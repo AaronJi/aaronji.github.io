@@ -1,4 +1,11 @@
 email: jiluo@bfsu.edu.cn
 github_username: AaronJi
-dblp_url: https://dblp.org/pid/137/5083.html
+scholar_userid: G34tloYAAAAJ
+dblp_url: https://dblp.org/pid/137/5083
+orcid_id: 0000-0002-2484-5345
+semanticscholar_id: Luo-Ji/2147295496
+acl_anthology:
+  title: ACL Anthology
+  logo: fa-solid fa-book-open
+  url: https://aclanthology.org/people/luo-ji/
 cv_pdf: /assets/rendercv/rendercv_output/Luo_Ji_CV.pdf

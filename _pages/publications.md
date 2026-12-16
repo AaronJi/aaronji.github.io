@@ -7,9 +7,12 @@ nav: true
 nav_order: 2
 ---
 
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature -->
+{% assign profiles = site.data.socials %}
+[Google Scholar](https://scholar.google.com/citations?hl=en&user={{ profiles.scholar_userid }}) ·
+[DBLP]({{ profiles.dblp_url }}) ·
+[ORCID](https://orcid.org/{{ profiles.orcid_id }}) ·
+[Semantic Scholar](https://www.semanticscholar.org/author/{{ profiles.semanticscholar_id }}) ·
+[ACL Anthology]({{ profiles.acl_anthology.url }})
 
 {% include bib_search.liquid %}
 

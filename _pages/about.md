@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href="https://ai.bfsu.edu.cn/">Key Laboratory of Artificial Intelligence and Human Languages</a> · Beijing Foreign Studies University
+subtitle: <a href="https://ai.bfsu.edu.cn/">Artificial Intelligence and Human Languages Lab</a> · Beijing Foreign Studies University
 
 profile:
   align: right
