@@ -14,17 +14,17 @@
 
 以下路径用于定位。若模板版本或目录发生变化，以当前页面实际读取的文件为准。
 
-| 更新对象 | 优先检查 | 操作要点 |
-| --- | --- | --- |
-| 站点名称、作者、地址 | `_config.yml` | 保持根站点 URL 和空的 `baseurl`，保留原字段 |
-| 个人简介与首页版块 | `_pages/about.md` | 核对 front matter、头像、简介和版块开关 |
-| 论文与代表作 | `_bibliography/papers.bib`、`_pages/publications.md` | 维护一份论文元数据，复用模板渲染 |
-| 合作者、会议及期刊 | `_data/coauthors.yml`、`_data/venues.yml` | 复用已有键名，核对同名作者 |
-| 新闻与媒体报道 | `_news/`、首页新闻配置 | 按实际事件日期展示，最新在前 |
-| 科研项目 | `_projects/`、`_pages/projects.md` | 核对分类、排序、时间和项目角色 |
-| CV 与学术服务 | `_pages/cv.md`、`_data/cv.yml`、`assets/json/resume.json` | 先确认哪一份数据或 PDF 正在使用，仅更新生效来源 |
-| 学术账号与联系方式 | `_data/socials.yml` | 仅使用已确认的公开账号和工作联系方式 |
-| 图片、附件 | `assets/img/`、`assets/pdf/` | 核对公开权限、大小写、链接和图片替代文本 |
+| 更新对象             | 优先检查                                                  | 操作要点                                        |
+| -------------------- | --------------------------------------------------------- | ----------------------------------------------- |
+| 站点名称、作者、地址 | `_config.yml`                                             | 保持根站点 URL 和空的 `baseurl`，保留原字段     |
+| 个人简介与首页版块   | `_pages/about.md`                                         | 核对 front matter、头像、简介和版块开关         |
+| 论文与代表作         | `_bibliography/papers.bib`、`_pages/publications.md`      | 维护一份论文元数据，复用模板渲染                |
+| 合作者、会议及期刊   | `_data/coauthors.yml`、`_data/venues.yml`                 | 复用已有键名，核对同名作者                      |
+| 新闻与媒体报道       | `_news/`、首页新闻配置                                    | 按实际事件日期展示，最新在前                    |
+| 科研项目             | `_projects/`、`_pages/projects.md`                        | 核对分类、排序、时间和项目角色                  |
+| CV 与学术服务        | `_pages/cv.md`、`_data/cv.yml`、`assets/json/resume.json` | 先确认哪一份数据或 PDF 正在使用，仅更新生效来源 |
+| 学术账号与联系方式   | `_data/socials.yml`                                       | 仅使用已确认的公开账号和工作联系方式            |
+| 图片、附件           | `assets/img/`、`assets/pdf/`                              | 核对公开权限、大小写、链接和图片替代文本        |
 
 模板中的示例姓名、论文、新闻和职位只能作为格式参考。首次个性化时先识别示例内容及其引用关系，按用户要求替换或移除。未提供真实内容的栏目可建议隐藏，不编造条目填充页面。
 
